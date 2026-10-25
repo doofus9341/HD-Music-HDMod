@@ -71,19 +71,19 @@ end
 local default_options_data = {
 	level_music_transition = false,
 }
-local default_options = table.unpack({ default_options_data })
+local options_values = table.unpack({ default_options_data })
 local function register_options()
 	register_option_bool(
 		"level_music_transition",
 		"Level Music - Play during level transitions",
 		"Level music will keep playing during level transitions instead of stopping",
-		default_options.level_music_transition
+		options_values.level_music_transition
 	)
 	register_option_button("_reset", "Reset options to defaults", "", function()
-		default_options = table.unpack({ default_options_data })
+		options_values = table.unpack({ default_options_data })
 		register_options()
-		for k, v in pairs(default_options_data) do
-			options[k] = v
+		for key, value in pairs(default_options_data) do
+			options[key] = value
 		end
 	end)
 end
@@ -105,16 +105,20 @@ end, ON.SAVE)
 
 set_callback(function(load_ctx)
 	local options_data_json = load_ctx:load()
+
 	if options_data_json ~= "" then
-		default_options = json.decode(options_data_json)
+		options_values = json.decode(options_data_json)
 	end
-	for idx, value in pairs(default_options_data) do
-		if default_options[idx] == nil then
-			default_options[idx] = value
+
+	for key, value in pairs(default_options_data) do
+		if options_values[key] == nil then
+			options_values[key] = value
 		end
 	end
+
 	register_options()
-	for key, value in pairs(default_options) do
+
+	for key, value in pairs(options_values) do
 		options[key] = value
 	end
 end, ON.LOAD)
