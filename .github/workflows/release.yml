@@ -16,6 +16,7 @@ jobs:
         run: |
           rm -rf .git
           rm -rf .github
+          rm -rf .gitattributes
           rm -f .gitignore
 
       - name: Create ZIP file
