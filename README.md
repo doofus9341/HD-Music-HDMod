@@ -1,0 +1,29 @@
+#### A music pack bringing Spelunky HD's music to HDMod!
+---
+### :warning: **Requires [HDMod](https://spelunky.fyi/mods/m/hdmod/)!** :warning:
+#### **This mod doesn't do anything on its own and is designed for use with the latest version of [HDMod](https://spelunky.fyi/mods/m/hdmod/).**
+---
+### **Features**
+- Full integration with HDMod. Spelunky HD's music and ambience will correctly play for special levels, shops, and bosses!
+ - Fully scripted music. Music behaves just like it does in HD including adventure music, "egg" tracks, credits music, and more!
+ - Uses Playlunky's advanced FMOD Studio API features. Music muffles, pitch shifts and fades out just like Vanilla music!
+
+*Due to limitations in HDMod's music engine, this mod does not currently replace shopkeeper aggro music.*
+
+### **Usage**
+After installing, make sure HD-Music-HDMod appears after HDMod in Modlunky 2's Load Order:
+ - Enable the mod after HDMod so it appears below it in the Load Order
+ - Drag the mod below HDMod using the Reorder button to the left of the mods icon
+
+ To use the music pack, in HDMod's options menu open the Music Packs section. Select HDMusic in the Music packs dropdown menu, and press the Load button.
+
+---
+### **Credits**
+##### **FMOD Project/Programming**
+- doofus9341/taffer
+##### **Mod Logo**
+- The Greeni Porcini
+##### **Playtesting**
+- The Greeni Porcini
+- ToastGhost
+- Super Ninja Fat
