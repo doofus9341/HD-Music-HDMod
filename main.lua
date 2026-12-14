@@ -6,7 +6,7 @@ hdmod = import("tilecode/hdmod", hdmod_version)
 musicdata = require("musicdata")
 
 meta.name = "HD-Music-HDMod"
-meta.version = "1.0.0"
+meta.version = "1.0.1"
 meta.description = "Spelunky HD's music for HDMod"
 meta.author = "Taffer"
 
