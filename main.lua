@@ -1,4 +1,4 @@
-local hdmod_version <const> = "2.0.1"
+local hdmod_version <const> = "2.1.0"
 
 ---@diagnostic disable: lowercase-global
 bankmanagerlib = require("fmod_bank_manager")
