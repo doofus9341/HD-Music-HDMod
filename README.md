@@ -17,6 +17,19 @@ After installing, make sure HD-Music-HDMod appears after HDMod in Modlunky 2's L
 
  To use the music pack, in HDMod's options menu open the Music Packs section. Select HDMusic in the Music packs dropdown menu, and press the Load button.
 
+### **Looking to create your own music pack for HDMod?**
+An empty music pack template repository is available here:
+
+[HDMod-music-pack-template](https://github.com/doofus9341/HDMod-music-pack-template/)
+
+The Spelunky 2 FMOD Studio template project for building new FMOD banks is available here:
+
+[Spel2-FMOD-Template](https://github.com/doofus9341/Spel2-FMOD-Template)
+
+Documentation for the Spelunky 2 FMOD Studio template is available:
+
+[Spel2-FMOD-Template Wiki](https://github.com/doofus9341/Spel2-FMOD-Template/wiki)
+
 ---
 ### **Credits**
 ##### **FMOD Project/Programming**
